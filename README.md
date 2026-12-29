@@ -3,7 +3,7 @@
 A pricing and listing helper for Lucknow chikankari sellers.
 
 ## What it does
-- Suggests a selling price from fabric, embroidery, washing and courier costs
+- Suggests a selling price from fabric, embroidery, washing and courier costs.
 - Accounts for marketplace fees and returns
 - Writes a ready-to-copy product listing (from a template, no AI yet)
 
